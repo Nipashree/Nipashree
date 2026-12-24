@@ -15,7 +15,7 @@
 - ✈️ Keen interest in **Aerospace & Aeronautics** — curious about tech that reaches beyond Earth 🌌
 - 🥋 **Karate Learner** – keeping my body and mind active in all situations
 - 🌱 Always curious about **new tech**, **problem-solving**, and **innovations**
-- 🎯 Goal: Build tech that **protects**, **learns**, **creates**, and **flies** 🚀
+- 🎯 Goal: Build tech that **protects**, **learns**, **creates**, and **flies**  🚀
 
 ---
 
